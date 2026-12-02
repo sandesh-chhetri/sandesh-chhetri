@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0B1221" />
+      <stop offset="100%" stop-color="#0F1C33" />
+    </linearGradient>
+
+    <radialGradient id="glow" cx="78%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0B1221" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.55" />
+    </pattern>
+
+    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .flow-fast {
+      stroke-dasharray: 6 10;
+      animation: flow 1.8s linear infinite;
+    }
+    .flow-slow {
+      stroke-dasharray: 5 12;
+      animation: flow 2.8s linear infinite;
+    }
+    .flow-rev {
+      stroke-dasharray: 5 11;
+      animation: flowRev 2.3s linear infinite;
+    }
+    .pulse {
+      animation: pulseAnim 2.2s ease-in-out infinite;
+    }
+    @keyframes flow {
+      to { stroke-dashoffset: -32; }
+    }
+    @keyframes flowRev {
+      to { stroke-dashoffset: 32; }
+    }
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  
+  <rect width="900" height="260" rx="14" fill="url(#bg)" />
+  <rect width="900" height="260" rx="14" fill="url(#grid)" />
+  <rect width="900" height="260" rx="14" fill="url(#glow)" />
+  <rect x="0.75" y="0.75" width="898.5" height="258.5" rx="13.5" fill="none" stroke="#1E3A5F" stroke-width="1.5" />
+
+  
+  <circle cx="52" cy="48" r="4.5" fill="#22C55E" class="pulse" filter="url(#neon)" />
+  <text x="66" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8" letter-spacing="1.2">
+    NODE ONLINE // DARWIN, NT
+  </text>
+
+  
+  <text x="45" y="106" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC" letter-spacing="1">
+    SANDESH CHHETRI
+  </text>
+  <text x="45" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="600" fill="#38BDF8">
+    IT Support  •  Systems Admin  •  Cloud &amp; Networking
+  </text>
+  <text x="45" y="168" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="13" fill="#94A3B8">
+    Software dev background now building Windows, AD DS, PowerShell &amp; Azure labs.
+  </text>
+
+  
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#BAE6FD">
+    <rect x="45" y="194" width="66" height="25" rx="6" fill="#0F172A" stroke="#0369A1" stroke-width="1" />
+    <text x="78" y="210" text-anchor="middle">TCP/IP</text>
+
+    <rect x="119" y="194" width="64" height="25" rx="6" fill="#0F172A" stroke="#0369A1" stroke-width="1" />
+    <text x="151" y="210" text-anchor="middle">AD DS</text>
+
+    <rect x="191" y="194" width="62" height="25" rx="6" fill="#0F172A" stroke="#0369A1" stroke-width="1" />
+    <text x="222" y="210" text-anchor="middle">Azure</text>
+
+    <rect x="261" y="194" width="92" height="25" rx="6" fill="#0F172A" stroke="#0369A1" stroke-width="1" />
+    <text x="307" y="210" text-anchor="middle">PowerShell</text>
+
+    <rect x="361" y="194" width="84" height="25" rx="6" fill="#0F172A" stroke="#0369A1" stroke-width="1" />
+    <text x="403" y="210" text-anchor="middle">Jira ITSM</text>
+  </g>
+
+  
+  
+  <g stroke="#1E3A5F" stroke-width="1.8" fill="none">
+    <line x1="710" y1="68" x2="600" y2="140" />
+    <line x1="710" y1="68" x2="818" y2="140" />
+    <line x1="600" y1="140" x2="818" y2="140" />
+    <line x1="600" y1="140" x2="710" y2="206" />
+    <line x1="818" y1="140" x2="710" y2="206" />
+  </g>
+
+  
+  <g fill="none" stroke-width="2" stroke-linecap="round" filter="url(#neon)">
+    <line x1="710" y1="68" x2="600" y2="140" stroke="#38BDF8" class="flow-fast" />
+    <line x1="710" y1="68" x2="818" y2="140" stroke="#0EA5E9" class="flow-slow" />
+    <line x1="600" y1="140" x2="818" y2="140" stroke="#22C55E" class="flow-rev" />
+    <line x1="600" y1="140" x2="710" y2="206" stroke="#38BDF8" class="flow-slow" />
+    <line x1="818" y1="140" x2="710" y2="206" stroke="#38BDF8" class="flow-fast" />
+  </g>
+
+  
+  <g transform="translate(656, 36)">
+    <rect width="108" height="40" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" />
+    <circle cx="16" cy="20" r="4" fill="#38BDF8" class="pulse" />
+    <text x="61" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="700" fill="#E0F2FE">AZURE / M365</text>
+  </g>
+
+  
+  <g transform="translate(550, 120)">
+    <rect width="100" height="38" rx="9" fill="#0F172A" stroke="#0EA5E9" stroke-width="1.4" />
+    <circle cx="15" cy="19" r="3.5" fill="#22C55E" />
+    <text x="57" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="600" fill="#CBD5E1">VPN / FW</text>
+  </g>
+
+  
+  <g transform="translate(766, 120)">
+    <rect width="104" height="38" rx="9" fill="#0F172A" stroke="#0EA5E9" stroke-width="1.4" />
+    <circle cx="15" cy="19" r="3.5" fill="#22C55E" />
+    <text x="59" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="600" fill="#CBD5E1">AD DS / DC</text>
+  </g>
+
+  
+  <g transform="translate(656, 190)">
+    <rect width="108" height="38" rx="9" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" />
+    <circle cx="15" cy="19" r="3.5" fill="#38BDF8" class="pulse" />
+    <text x="60" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="600" fill="#E0F2FE">L1/L2 DESK</text>
+  </g>
+</svg>
