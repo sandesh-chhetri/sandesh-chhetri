@@ -19,7 +19,7 @@
 
 I'm **Sandesh Chhetri**, an IT graduate and Master of ICT candidate based in **Darwin, NT**.
 
-I started out building full-stack web apps, mobile apps, and backend APIs in Java, Python, and React. Now I'm focusing on **L1/L2 IT Support, Systems Administration, Networking, and Cloud Infrastructure**, combining troubleshooting and automation with hands-on Windows, Active Directory, and Azure labs.
+I started out building full-stack web apps, automation pipelines, and backend APIs in Java, Python, and React. Now I'm focusing on **L1/L2 IT Support, Systems Administration, Networking, and Cloud Infrastructure**, combining troubleshooting and automation with hands-on Windows, Active Directory, and Azure labs.
 
 ```powershell
 PS C:\Users\sandesh> Get-EngineerProfile
@@ -28,7 +28,7 @@ Education      : Master of ICT (Expected Feb 2028) | Bachelor of IT (Completed 2
 Certification  : ITIL 4 Foundation (Active)
 Current_Study  : Microsoft Azure Administrator (AZ-104) & Cisco Networking (CCNA)
 Target_Path    : L1/L2 IT Support -> Systems Administration -> Cloud Engineering
-Strengths      : Incident Triage, TCP/IP Diagnostics, Hybrid Identity, Automation & Full-Stack Dev
+Strengths      : Incident Triage, Networking Fundamentals, Automation & Full-Stack Dev
 ```
 
 ---
@@ -39,25 +39,25 @@ Strengths      : Incident Triage, TCP/IP Diagnostics, Hybrid Identity, Automatio
   <tr>
     <td width="50%" valign="top">
       <h4>🛠️ <a href="https://github.com/sandesh-chhetri/it-support-homelab">IT Support &amp; SysAdmin Homelab</a></h4>
-      <p>Documenting Jira Service Management workflows (5 simulated L1/L2 tickets), Windows &amp; TCP/IP diagnostics, Active Directory, PowerShell, and Azure labs.</p>
+      <p>Phase 1 complete with 5 simulated Jira Service Management L1/L2 tickets; actively expanding into Windows &amp; TCP/IP diagnostics, Active Directory, PowerShell, and Azure labs.</p>
       <p><code>Jira ITSM</code> <code>Windows</code> <code>TCP/IP</code> <code>AD DS</code> <code>PowerShell</code> <code>Azure</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>✍️ <a href="https://writegy.onrender.com">Writegy (Live App)</a></h4>
-      <p>Full-stack AI grammar assistant and infinite-canvas note-taking web app with Apple Pencil support, JWT authentication, and cloud storage.</p>
+      <h4>✍️ <a href="https://github.com/sandesh-chhetri/writegy">Writegy</a> (<a href="https://writegy.onrender.com">Live App</a>)</h4>
+      <p>Full-stack AI writing assistant and infinite-canvas note-taking web app with Apple Pencil support, JWT authentication, and cloud storage.</p>
       <p><code>Java 21</code> <code>Spring Boot</code> <code>React</code> <code>PostgreSQL</code> <code>Supabase</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤖 Job-Hunter-AU</h4>
-      <p>Automated Python scraper running on scheduled GitHub Actions to monitor Darwin job boards and push filtered matches directly to Telegram.</p>
+      <h4>🤖 <a href="https://github.com/sandesh-chhetri/job-hunter-au">Job-Hunter-AU</a></h4>
+      <p>Automated Python job-scraping pipeline running on scheduled GitHub Actions to monitor Darwin IT and casual roles and send filtered alerts via Telegram.</p>
       <p><code>Python</code> <code>GitHub Actions</code> <code>Telegram API</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>📱 SpeakUp &amp; BookExchange</h4>
-      <p>University capstone &amp; team apps: a React Native public-speaking mobile app with Firebase Auth, and a PHP/MySQL student textbook platform.</p>
-      <p><code>React Native</code> <code>Firebase</code> <code>PHP</code> <code>MySQL</code></p>
+      <h4>📄 <a href="https://github.com/sandesh-chhetri/resume-reviewer-ai">Resume Reviewer AI</a></h4>
+      <p>Python-based AI tool that parses resumes, evaluates formatting and role alignment, and generates actionable feedback for technical applications.</p>
+      <p><code>Python</code> <code>AI / LLM API</code> <code>Automation</code></p>
     </td>
   </tr>
 </table>
@@ -83,4 +83,10 @@ Strengths      : Incident Triage, TCP/IP Diagnostics, Hybrid Identity, Automatio
   <img width="49%" src="https://streak-stats.demolab.com/?user=sandesh-chhetri&card_width=495&card_height=195&background=45,070B14,0F1C33&border=1E3A5F&border_radius=12&stroke=1E3A5F&ring=38BDF8&fire=22C55E&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B" alt="GitHub Streak" />
   <br/>
   <img width="98.5%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sandesh-chhetri&layout=compact&langs_count=8&card_width=990&bg_color=45,070B14,0F1C33&title_color=38BDF8&text_color=CBD5E1&border_color=1E3A5F&border_radius=12" alt="Top Languages" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Open to L1/L2 IT Support, Service Desk, and Junior Systems Administration opportunities in Darwin, NT (and remote across Australia).</sub>
 </div>
