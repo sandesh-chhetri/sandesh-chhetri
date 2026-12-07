@@ -11,6 +11,9 @@
     <img src="https://img.shields.io/badge/Live_App:_Writegy-0B1221?style=for-the-badge&logo=render&logoColor=38BDF8" alt="Writegy Live" />
   </a>
   <img src="https://img.shields.io/badge/Darwin%2C_NT-Australia-0B1221?style=for-the-badge&logo=googlemaps&logoColor=94A3B8" alt="Location" />
+  <a href="https://sandesh-chhetri.github.io/SandeshKoWebsite/">
+    <img src="https://img.shields.io/badge/Portfolio-0B1221?style=for-the-badge&logo=githubpages&logoColor=38BDF8" alt="Portfolio" />
+  </a>
 </div>
 
 ---
@@ -24,9 +27,8 @@ I started out building full-stack web apps, automation pipelines, and backend AP
 ```powershell
 PS C:\Users\sandesh> Get-EngineerProfile
 
-Education      : Master of ICT (Expected Feb 2028) | Bachelor of IT (Completed 2025)
-Certification  : ITIL 4 Foundation (Active)
-Current_Study  : Microsoft Azure Administrator (AZ-104) & Cisco Networking (CCNA)
+Education      : Master of ICT (Expected 2028) | Bachelor of IT (Completed 2025)
+In_Progress    : ITIL 4 Foundation | Microsoft Azure (AZ-104) | Cisco (CCNA)
 Target_Path    : L1/L2 IT Support -> Systems Administration -> Cloud Engineering
 Strengths      : Incident Triage, Networking Fundamentals, Automation & Full-Stack Dev
 ```
