@@ -41,8 +41,8 @@ Strengths      : Incident Triage, Networking Fundamentals, Automation & Full-Sta
   <tr>
     <td width="50%" valign="top">
       <h4>🛠️ <a href="https://github.com/sandesh-chhetri/it-support-homelab">IT Support &amp; SysAdmin Homelab</a></h4>
-      <p>Phase 1 complete with 5 simulated Jira Service Management L1/L2 tickets; actively expanding into Windows &amp; TCP/IP diagnostics, Active Directory, PowerShell, and Azure labs.</p>
-      <p><code>Jira ITSM</code> <code>Windows</code> <code>TCP/IP</code> <code>AD DS</code> <code>PowerShell</code> <code>Azure</code></p>
+      <p>Completed 4-phase hands-on lab covering Jira ITSM L1/L2 ticketing, Windows &amp; TCP/IP diagnostics, Active Directory / Entra ID, and PowerShell/Azure administration.</p>
+      <p><code>Jira ITSM</code> <code>Windows</code> <code>TCP/IP</code> <code>AD DS</code> <code>Entra ID</code> <code>PowerShell</code> <code>Azure</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>✍️ <a href="https://github.com/sandesh-chhetri/writegy">Writegy</a> (<a href="https://writegy.onrender.com">Live App</a>)</h4>
